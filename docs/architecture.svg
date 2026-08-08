@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc">
+  <title id="title">Ontario Watershed Watch architecture</title>
+  <desc id="desc">Official Ontario open data flows through immutable Bronze, quality-first Silver, decision-ready Gold, then Databricks SQL and Streamlit.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081723"/>
+      <stop offset="0.58" stop-color="#123b4b"/>
+      <stop offset="1" stop-color="#17665f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#061019" flood-opacity="0.24"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#d8ff4f"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="560" rx="32" fill="url(#bg)"/>
+  <circle cx="1240" cy="40" r="250" fill="#1bb8a6" opacity="0.12"/>
+  <circle cx="1320" cy="490" r="190" fill="#d8ff4f" opacity="0.06"/>
+  <text x="64" y="70" fill="#d8ff4f" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">AUDITABLE PUBLIC-SECTOR DATA ENGINEERING</text>
+  <text x="64" y="118" fill="#ffffff" font-family="Arial, sans-serif" font-size="40" font-weight="700">Ontario Watershed Watch</text>
+  <text x="64" y="151" fill="#cfe4e1" font-family="Arial, sans-serif" font-size="20">62 years · 7.81 million measurements · one transparent analytical path</text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="212" width="238" height="214" rx="22" fill="#f5f7f2"/>
+    <rect x="338" y="212" width="238" height="214" rx="22" fill="#f5f7f2"/>
+    <rect x="612" y="212" width="238" height="214" rx="22" fill="#f5f7f2"/>
+    <rect x="886" y="212" width="238" height="214" rx="22" fill="#f5f7f2"/>
+    <rect x="1160" y="212" width="176" height="214" rx="22" fill="#d8ff4f"/>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <circle cx="104" cy="252" r="19" fill="#1bb8a6"/><text x="104" y="259" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">1</text>
+    <text x="92" y="302" fill="#0c1b2a" font-size="24" font-weight="700">Ontario CKAN</text>
+    <text x="92" y="336" fill="#5b6b79" font-size="17">12 measurement files</text>
+    <text x="92" y="364" fill="#5b6b79" font-size="17">2 reference lookups</text>
+    <text x="92" y="392" fill="#5b6b79" font-size="17">URLs · timestamps · hashes</text>
+
+    <circle cx="378" cy="252" r="19" fill="#1bb8a6"/><text x="378" y="259" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">2</text>
+    <text x="366" y="302" fill="#0c1b2a" font-size="24" font-weight="700">Bronze</text>
+    <text x="366" y="336" fill="#5b6b79" font-size="17">Immutable source snapshot</text>
+    <text x="366" y="364" fill="#5b6b79" font-size="17">Four schema families</text>
+    <text x="366" y="392" fill="#5b6b79" font-size="17">Row-level lineage</text>
+
+    <circle cx="652" cy="252" r="19" fill="#1bb8a6"/><text x="652" y="259" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">3</text>
+    <text x="640" y="302" fill="#0c1b2a" font-size="24" font-weight="700">Silver</text>
+    <text x="640" y="336" fill="#5b6b79" font-size="17">7,805,276 normalized facts</text>
+    <text x="640" y="364" fill="#5b6b79" font-size="17">Raw values preserved</text>
+    <text x="640" y="392" fill="#5b6b79" font-size="17">Quality states exposed</text>
+
+    <circle cx="926" cy="252" r="19" fill="#1bb8a6"/><text x="926" y="259" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">4</text>
+    <text x="914" y="302" fill="#0c1b2a" font-size="24" font-weight="700">Gold</text>
+    <text x="914" y="336" fill="#5b6b79" font-size="17">Coverage and trends</text>
+    <text x="914" y="364" fill="#5b6b79" font-size="17">Station summaries</text>
+    <text x="914" y="392" fill="#5b6b79" font-size="17">Review signals</text>
+
+    <circle cx="1200" cy="252" r="19" fill="#0c1b2a"/><text x="1200" y="259" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">5</text>
+    <text x="1188" y="302" fill="#0c1b2a" font-size="23" font-weight="700">Explore</text>
+    <text x="1188" y="336" fill="#294344" font-size="16">Databricks SQL</text>
+    <text x="1188" y="364" fill="#294344" font-size="16">Streamlit</text>
+    <text x="1188" y="392" fill="#294344" font-size="16">Evidence files</text>
+  </g>
+
+  <g stroke="#d8ff4f" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M307 319 H329"/>
+    <path d="M581 319 H603"/>
+    <path d="M855 319 H877"/>
+    <path d="M1129 319 H1151"/>
+  </g>
+  <text x="64" y="501" fill="#b9ceca" font-family="Arial, sans-serif" font-size="16">Anomalies are investigation prompts—not violations, diagnoses, or safety findings.</text>
+  <text x="1336" y="501" text-anchor="end" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Hazim Ali · 2026</text>
+</svg>

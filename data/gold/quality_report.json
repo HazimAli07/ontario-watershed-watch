@@ -1,0 +1,18 @@
+{
+  "numeric_rows": 7802229,
+  "bdl_rows": 876225,
+  "invalid_dates": 0,
+  "sampled_station_ids": 2493,
+  "analyte_codes": 290,
+  "start_date": "1964-06-10",
+  "end_date": "2025-12-09",
+  "rows_without_coordinates": 531703,
+  "unmatched_station_ids": 301,
+  "raw_rows": 7810461,
+  "silver_rows": 7805276,
+  "exact_duplicate_rows": 5185,
+  "registered_station_ids": 2210,
+  "active_station_ids": 443,
+  "station_ids_without_coordinates": 13,
+  "source_files": 12
+}

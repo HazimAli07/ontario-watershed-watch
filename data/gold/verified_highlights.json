@@ -1,0 +1,71 @@
+{
+  "snapshot": {
+    "numeric_rows": 7802229,
+    "bdl_rows": 876225,
+    "invalid_dates": 0,
+    "sampled_station_ids": 2493,
+    "analyte_codes": 290,
+    "start_date": "1964-06-10",
+    "end_date": "2025-12-09",
+    "rows_without_coordinates": 531703,
+    "unmatched_station_ids": 301,
+    "raw_rows": 7810461,
+    "silver_rows": 7805276,
+    "exact_duplicate_rows": 5185,
+    "registered_station_ids": 2210,
+    "active_station_ids": 443,
+    "station_ids_without_coordinates": 13,
+    "source_files": 12
+  },
+  "latest_year": {
+    "site_labels": 452,
+    "mapped_site_labels": 444,
+    "chloride": {
+      "detected_measurements": 3659,
+      "stations": 448,
+      "median_mg_l": 36.8,
+      "p95_mg_l": 267.1,
+      "maximum_mg_l": 4370.0
+    },
+    "total_phosphorus": {
+      "detected_measurements": 3670,
+      "stations": 449,
+      "median_ug_l": 14.0,
+      "p95_ug_l": 138.55
+    },
+    "phosphorus_solids_pairs": 3353,
+    "log10_phosphorus_solids_correlation": 0.45,
+    "priority_anomaly_signals": 414
+  },
+  "balanced_site_change": [
+    {
+      "analyte_code": "CLIDUR",
+      "common_stations": 396,
+      "median_2022": 31.75,
+      "median_2025": 34.875,
+      "change_percent": 9.8
+    },
+    {
+      "analyte_code": "NNOTUR",
+      "common_stations": 396,
+      "median_2022": 0.56,
+      "median_2025": 0.57,
+      "change_percent": 1.8
+    },
+    {
+      "analyte_code": "PPUT",
+      "common_stations": 393,
+      "median_2022": 0.02445,
+      "median_2025": 0.013049999999999999,
+      "change_percent": -46.6
+    },
+    {
+      "analyte_code": "RSP",
+      "common_stations": 393,
+      "median_2022": 4.37,
+      "median_2025": 3.76,
+      "change_percent": -14.0
+    }
+  ],
+  "interpretation": "All trends and anomaly scores are descriptive monitoring signals, not regulatory exceedances, safety classifications, or causal findings."
+}
