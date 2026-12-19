@@ -6,6 +6,12 @@ An end-to-end public-sector data engineering and environmental analytics project
 
 > **Evidence status:** the figures below were reproduced by the repository pipeline on August 8, 2026 against the official 1964–2025 CSV snapshot. Machine-readable evidence is published in [`data/gold/quality_report.json`](data/gold/quality_report.json) and [`data/gold/verified_highlights.json`](data/gold/verified_highlights.json). Databricks execution is reported separately from local verification.
 
+## Explore the evidence
+
+[![Ontario Watershed Watch dashboard preview](docs/app-preview.png)](docs/app-preview.png)
+
+Start with the [2025 chloride summaries](data/gold/core_analyte_summary.csv) and the [matched-station comparison](data/gold/balanced_site_change.csv). The matched comparison uses the same qualifying sites in both years. For coverage and exclusions, see the [quality report](data/gold/quality_report.json) and the [source manifest](data/gold/source_snapshot_manifest.json). The underlying measures and review signals support investigation. Regulatory classification is outside the scope of this analysis.
+
 ## Verified source snapshot
 
 | Evidence | Verified result |
