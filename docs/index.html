@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f1e7">
+  <meta name="description" content="Explore stream-water chemistry at Ontario monitoring stations, backed by 7.81 million official measurements collected from 1964 to 2025.">
+  <meta property="og:title" content="Ontario Watershed Watch — Stream chemistry atlas">
+  <meta property="og:description" content="2025 station chemistry and six decades of monitoring records.">
+  <meta property="og:image" content="https://hazimali07.github.io/ontario-watershed-watch/social-preview.png">
+  <title>Ontario Watershed Watch</title>
+  <link rel="stylesheet" href="atlas/atlas.css">
+  <script src="atlas/atlas.mjs" type="module"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <a class="brand" href="./">Ontario Watershed Watch</a>
+    <nav aria-label="Main">
+      <a href="#stations">Station atlas</a>
+      <a href="#record">Historical record</a>
+      <a href="https://github.com/HazimAli07/ontario-watershed-watch">GitHub ↗</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-heading">
+      <div>
+        <p class="overline">2025 station atlas <span>·</span> Ontario, Canada</p>
+        <h1 id="page-heading">What’s in the streams?</h1>
+      </div>
+      <p>Explore four measures of stream chemistry from Ontario’s monitoring network. Follow a single site or compare how sampling has changed since 1964.</p>
+    </section>
+
+    <noscript><p>The atlas requires JavaScript. Open the <a href="https://github.com/HazimAli07/ontario-watershed-watch/tree/main/data/gold">published data tables</a> to view the measurements and summaries.</p></noscript>
+    <p id="error" role="alert" hidden></p>
+    <section id="stations" aria-label="Station atlas">
+      <form class="controls" action="#stations">
+        <label class="analyte">Measure
+          <select id="analyte">
+            <option value="CLIDUR">Chloride</option>
+            <option value="PPUT">Total phosphorus</option>
+            <option value="NNOTUR">Nitrate + nitrite</option>
+            <option value="RSP">Suspended solids</option>
+          </select>
+        </label>
+        <label>Find a stream or station
+          <input type="search" id="query" placeholder="e.g. Credit River">
+        </label>
+        <label class="view">Map extent
+          <select id="extent">
+            <option value="network">Whole network</option>
+            <option value="horseshoe">Golden Horseshoe</option>
+            <option value="station">Selected station</option>
+          </select>
+        </label>
+      </form>
+      <div class="field">
+        <figure class="map">
+          <canvas id="map" aria-label="Station locations and concentrations. Use the station directory below to select a site with your keyboard."></canvas>
+          <figcaption>
+            <span id="map-status" aria-live="polite">Loading 2025 station data…</span>
+            <span class="legend" id="legend"></span>
+          </figcaption>
+        </figure>
+        <aside class="station" aria-labelledby="station-heading">
+          <p class="overline">2025 station record</p>
+          <h2 id="station-heading">Select a station</h2>
+          <p id="station-location"></p>
+          <p id="station-median"></p>
+          <dl id="station-facts"></dl>
+        </aside>
+      </div>
+      <div class="station-table">
+        <div class="table-title">
+          <h2>Station directory</h2>
+          <div class="actions" role="group" aria-label="Station directory controls">
+            <button type="button" id="previous">Previous</button>
+            <span id="page-status" aria-live="polite"></span>
+            <button type="button" id="next">Next</button>
+            <button type="button" id="export">Download CSV</button>
+          </div>
+        </div>
+        <div class="scroll-table" tabindex="0" role="region" aria-label="Station directory table">
+          <table>
+            <thead><tr><th scope="col">Station</th><th scope="col">ID</th><th scope="col" id="median-heading">Median</th><th scope="col">Readings</th><th scope="col">Last sampled</th></tr></thead>
+            <tbody id="station-rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="record" aria-labelledby="record-title">
+      <div class="record-intro">
+        <div><p class="overline">1964–2025</p><h2 id="record-title">The monitoring record</h2></div>
+        <p class="record-count" id="record-count">7,810,461 <small>source measurements</small></p>
+      </div>
+      <div class="record-grid">
+        <article>
+          <h3>Annual sampling effort</h3>
+          <p>Quality-controlled rows by sample year.</p>
+          <div id="bars" aria-hidden="true"></div>
+          <div class="timeline-years" aria-hidden="true"><span>1964</span><span>1990</span><span>2025</span></div>
+          <p id="annual-selected"></p>
+          <label>Inspect a year <select id="year"></select></label>
+        </article>
+        <article>
+          <h3 id="matched-title">Matched-station comparison</h3>
+          <p id="matched-note"></p>
+          <dl id="matched-values"></dl>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p>Station medians summarize numeric 2025 results. Censored numeric results use half the reported detection limit. Comparisons describe the sampled sites. A compliance assessment requires additional criteria.</p>
+    <p>Contains information licensed under the <a href="https://www.ontario.ca/page/open-government-licence-ontario">Open Government Licence – Ontario</a>. Data from the <a href="https://data.ontario.ca/en/dataset/provincial-stream-water-quality-monitoring-network">Provincial (Stream) Water Quality Monitoring Network</a>. Lake geometry from <a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/">Natural Earth</a>.</p>
+    <p><a href="https://github.com/HazimAli07/ontario-watershed-watch/blob/main/METHODOLOGY.md">Methodology</a> · <a href="https://github.com/HazimAli07/ontario-watershed-watch/blob/main/data/gold/quality_report.json">Data quality report</a> · Hazim Ali</p>
+  </footer>
+</body>
+</html>

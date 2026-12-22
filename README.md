@@ -8,7 +8,7 @@ An end-to-end public-sector data engineering and environmental analytics project
 
 ## Explore the evidence
 
-[![Ontario Watershed Watch dashboard preview](docs/app-preview.png)](docs/app-preview.png)
+[Explore the live station atlas](https://hazimali07.github.io/ontario-watershed-watch/) to compare chloride, total phosphorus, nitrate + nitrite, and suspended solids. Search by stream name or station ID, inspect the underlying counts, and download the filtered station summaries.
 
 Start with the [2025 chloride summaries](data/gold/core_analyte_summary.csv) and the [matched-station comparison](data/gold/balanced_site_change.csv). The matched comparison uses the same qualifying sites in both years. For coverage and exclusions, see the [quality report](data/gold/quality_report.json) and the [source manifest](data/gold/source_snapshot_manifest.json). The underlying measures and review signals support investigation. Regulatory classification is outside the scope of this analysis.
 
@@ -88,7 +88,17 @@ Silver standardizes station IDs, dates, analyte identity, results, units, method
 
 Gold tables are small, dashboard-ready products for network coverage, station summaries, core-signal trends, and exploratory anomaly flags. Every view carries sample counts and quality context so a line or map marker is not separated from its evidence.
 
-## Interactive explorer
+## Interactive explorers
+
+The [public station atlas](https://hazimali07.github.io/ontario-watershed-watch/) loads the checked Gold exports directly in the browser. Its map shows the 2025 station summaries. The historical section shows annual sampling counts and a matched 2022–2025 comparison. Stations with unavailable coordinates remain searchable in the directory. The station colour scale uses the median and 90th percentile of site medians for the chosen analyte.
+
+Regenerate the static exports with Natural Earth’s public-domain lake geometry and the checked-in Gold CSVs:
+
+```bash
+curl --fail --location https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_lakes.geojson -o /tmp/ne_10m_lakes.geojson
+python build_atlas.py /tmp/ne_10m_lakes.geojson
+python -m http.server 8000 --directory docs
+```
 
 ![Ontario Watershed Watch application preview](docs/app-preview.png)
 
